@@ -1,2 +1,2 @@
 # Mi-repositorio-clase1
-Repositorio creado como práctica para aprender Git y GitHub.
+me llamo daniela Fernanda Martinez ramos estoy sacado mi segundo año de bachillerato pues el Repositorio es creado como práctica para aprender Git y GitHub
